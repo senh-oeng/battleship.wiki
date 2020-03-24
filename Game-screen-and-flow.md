@@ -5,7 +5,7 @@
   * Play 
      * Single-player 
      * Multiple players
-* Credit
-* Help
-* Setting 
-* Quit 
+  * Credit
+  * Help
+  * Setting 
+  * Quit 
