@@ -3,8 +3,8 @@
 * Introduction Screen – an introduction about the game 
 * Main menu: 
   * Play 
-   * Single-player 
-    * Multiple players
+     * Single-player 
+     * Multiple players
 * Credit
 * Help
 * Setting 
