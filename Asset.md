@@ -1,6 +1,6 @@
 Assets will allow for immersive gameplay. To keep the game interesting as well as having visuals are audio outputs when objects in the game interact with each other, and when the user is interacting with the game.
 
-Images:
+### Images:
 * Background
 * Different ships 
 * The tiles on the grid
@@ -8,7 +8,8 @@ Images:
 * Something to indicate a shot that hit (e.g explosion)
 * Image of different destroyed ships 
 * Image for when a target coordinate has been selected
-Audio Files:
+
+### Audio Files:
 * Sounds of explosion
 * Background music
 * Sounds of hitting water
