@@ -1,12 +1,14 @@
 ## 2.Game screen and flow
-* Splash screen (BATTLE SHIP)
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Battleship_game_board.svg/1024px-Battleship_game_board.svg.png)
-* Introduction Screen – an introduction about the game 
-* Main menu: 
-  * Play 
-     * Single-player 
+* Splash screen - display image of battleship and audio sound for 20 second, then display Main menu screen  
+
+![splash](https://user-images.githubusercontent.com/62004598/77646264-c474fc00-6f96-11ea-8672-15a5e2ba69e4.jpg)
+
+
+* Main menu screen contains: 
+  * Play(button) - when click on play button it will show:  
+     * Single player 
      * Multiple players
-  * Credit
-  * Help
-  * Setting 
-  * Quit 
+  * Option(button) 
+  * High Score(button) 
+  * Credit(button) 
+  * Exit(button) 
