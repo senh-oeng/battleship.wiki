@@ -8,4 +8,5 @@ The target platform is for the mobile device that friends can compete with each 
 Using the grid as the background of gameplay and the battleship is identified by the black boxes on the grid. The tile that each player has put is identified as a cross sign in the game.
 
 ## Audio Style:
-The tile is sound like the explosion of the tank cannon.
+The tile is sound like the explosion of the cannon
+
