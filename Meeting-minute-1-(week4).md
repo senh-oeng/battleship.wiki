@@ -1,8 +1,8 @@
 # Group 1 Meeting minute
-## # Date/Location: 31/03/20, SWE20001 Collaborate Ultra Session 
-## # Attendees: Senh, Sovandy, Hong, Nic 
-## # Start Time: 17.00
-## # End Time: [exact!]
+### ## # Date/Location: 31/03/20, SWE20001 Collaborate Ultra Session 
+### ## # Attendees: Senh, Sovandy, Hong, Nic 
+### ## # Start Time: 17.00
+### ## # End Time: [exact!]
 
 ## Decisions
 ## =========
