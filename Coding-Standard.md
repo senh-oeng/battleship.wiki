@@ -1,0 +1,1 @@
+List of the coding standard that can be used in the project:
