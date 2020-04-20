@@ -1,3 +1,1 @@
-After going through the entire code in the original Visual Basic Code, we have determined that most of the providing codes are well documented and it surely usable for our project because before the code has written, there is the summary on the top of its that telling the programmer what the purpose of the code. However, there are a few code files that not have much documented such as, 
-* GameResources.vb
-* UtilityFunctions.vb
+After going through the entire code in the original Visual Basic Code, we have determined that most of the providing codes are well documented and it surely usable for our project because before the code has written, there is the summary on the top of its that telling the programmer what the purpose of the code. However, there are a few code files that not have much documented such as, ### GameResources.vb and ### UtilityFunctions.vb.
