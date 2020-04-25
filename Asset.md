@@ -8,6 +8,8 @@ Assets will allow for immersive gameplay. To keep the game interesting as well a
 * Something to indicate a shot that hit (e.g explosion)
 * Image of different destroyed ships 
 * Image for when a target coordinate has been selected
+* Images for each button on the menu
+* Pause Menu
 
 ### Audio Files:
 * Sounds of explosion
